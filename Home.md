@@ -10,6 +10,8 @@ Welcome to the MoppingRobot wiki!
 
 ## Hardware  
 
+### Hardware design   
+
 ### Prototype board 
  
 ### PCB board  
@@ -18,7 +20,24 @@ Welcome to the MoppingRobot wiki!
 
 ## Software
 
+### Software Design
+
 ### [Automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software)
 
 ### [Manual mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software)
 
+## Evaluation
+
+### Revision control
+
+### Project management
+
+### Testing
+
+## Conclusion
+
+### Discussion
+
+## Reference
+
+## UML Links
