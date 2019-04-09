@@ -1,16 +1,24 @@
 Welcome to the MoppingRobot wiki!
 # Content
-## Background
+## Background  
 
+### Abstract  
 
-## Hardware
+### Function  
 
-### Prototype board
-### PCB board
-### Main part of robot
+### Component  list 
+
+## Hardware  
+
+### Prototype board 
+ 
+### PCB board  
+
+### Main part of robot  
 
 ## Software
 
-### Automatic mode
+### [Automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software)
 
-### Manual mode
+### [Manual mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software)
+
