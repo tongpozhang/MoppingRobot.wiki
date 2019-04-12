@@ -2,7 +2,7 @@ Welcome to the MoppingRobot wiki!
 # Content
 ## Background  
 
-### Abstract  
+### [Abstract](https://github.com/tongpozhang/MoppingRobot/wiki/Abstract)  
 
 ### Function  
 
