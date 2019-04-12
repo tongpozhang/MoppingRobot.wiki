@@ -4,7 +4,7 @@ Welcome to the MoppingRobot wiki!
 
 ### [Abstract](https://github.com/tongpozhang/MoppingRobot/wiki/Abstract)  
 
-### Function  
+### [Function](https://github.com/tongpozhang/MoppingRobot/wiki/Home/_edit)  
 
 ### Component  list 
 
