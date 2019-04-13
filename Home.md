@@ -26,7 +26,7 @@ Welcome to the MoppingRobot wiki!
 
 ### [Codes of Automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/automatic)
 
-### Codes of Manual mode
+### [Codes of Manual mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/manual)
 
 ### Codes of the QT project
 
