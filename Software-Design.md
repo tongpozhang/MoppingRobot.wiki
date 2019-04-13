@@ -1,6 +1,6 @@
 The developed software is compiled by [QT](https://www.qt.io/what-is-qt/?utm_campaign=Navigation%202019&utm_source=megamenu) which is a free and open-source widget toolkit for creating graphical user interfaces as well as cross-platform applications that run on various software and hardware platforms whose main compiling language is C++ [S1]. 
 
-The UML class diagram clearly shows the logic of the program.
+The UML class diagram clearly shows the logic of the program. The main part of the software contains three windows which are an interface, an automatic mode window and a manual mode window. The automatic mode window is responsible for activating the mopping robot to clean the area automatically. The manual mode window is responsible for remote controlling the mopping robot.
 ![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/UMLImproved1.png)
 
 Codes were divided into three parts which are [interface](https://github.com/tongpozhang/MoppingRobot/tree/master/software/interface), [automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/automatic) and [manual mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/manual). The whole project was stored in a file called [QT project](https://github.com/tongpozhang/MoppingRobot/tree/master/Project) which is all codes of the project and can be directly used in QT creator.
