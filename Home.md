@@ -22,13 +22,13 @@ Welcome to the MoppingRobot wiki!
 
 ### Software Design
 
-###Codes of Interface
+### Codes of Interface
 
-###Codes of Automatic mode
+### Codes of Automatic mode
 
-###Codes of Manual mode
+### Codes of Manual mode
 
-###Codes of the QT project
+### Codes of the QT project
 
 ## Evaluation
 
