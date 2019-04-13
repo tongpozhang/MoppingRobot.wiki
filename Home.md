@@ -45,4 +45,4 @@ Welcome to the MoppingRobot wiki!
 
 ### [Reference](https://github.com/tongpozhang/MoppingRobot/wiki/Reference)
 
-### UML Links
+### Social Media Links
