@@ -24,7 +24,7 @@ Welcome to the MoppingRobot wiki!
 
 ### [Codes of Interface](https://github.com/tongpozhang/MoppingRobot/tree/master/software/interface)
 
-### Codes of Automatic mode
+### [Codes of Automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/automatic)
 
 ### Codes of Manual mode
 
