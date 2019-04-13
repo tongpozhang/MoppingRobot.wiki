@@ -44,6 +44,6 @@ Welcome to the MoppingRobot wiki!
 
 ### Discussion
 
-### Reference
+### [Reference](https://github.com/tongpozhang/MoppingRobot/wiki/Reference)
 
 ### UML Links
