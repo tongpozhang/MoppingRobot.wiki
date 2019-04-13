@@ -20,7 +20,7 @@ Welcome to the MoppingRobot wiki!
 
 ## Software
 
-### Software Design
+### [Software Design](https://github.com/tongpozhang/MoppingRobot/wiki/Software-Design)
 
 ### Codes of Interface
 
