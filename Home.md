@@ -22,6 +22,8 @@ Welcome to the MoppingRobot wiki!
 
 ### [Software Design](https://github.com/tongpozhang/MoppingRobot/wiki/Software-Design)
 
+### [Details of the program]
+
 ### [Codes of Interface](https://github.com/tongpozhang/MoppingRobot/tree/master/software/interface)
 
 ### [Codes of Automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/automatic)
