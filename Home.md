@@ -22,9 +22,13 @@ Welcome to the MoppingRobot wiki!
 
 ### Software Design
 
-### [Automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software)
+###Codes of Interface
 
-### [Manual mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software)
+###Codes of Automatic mode
+
+###Codes of Manual mode
+
+###Codes of the QT project
 
 ## Evaluation
 
