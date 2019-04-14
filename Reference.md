@@ -1,9 +1,14 @@
-[H1]Arduino DC Motor Control Tutorial – L298N | PWM | H-Bridge, Dejan, Available online: https://howtomechatronics.com/tutorials/arduino/arduino-dc-motor-control-tutorial-l298n-pwm-h-bridge/
+[H1]Arduino DC Motor Control Tutorial – L298N | PWM | H-Bridge, Dejan,[online] Available: https://howtomechatronics.com/tutorials/arduino/arduino-dc-motor-control-tutorial-l298n-pwm-h-bridge/
 
-[H2]DUAL FULL-BRIDGE DRIVER, Available online:https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf
+[H2]DUAL FULL-BRIDGE DRIVER, [online] Availablee:https://docs-emea.rs-online.com/webdocs/0060/0900766b80060c26.pdf
 
-[S1] This is QT, Available online: 
+[S1] This is QT, [online] Available: 
 https://www.qt.io/what-is-qt/?utm_campaign=Navigation%202019&utm_source=megamenu
 
-[S2] WiringPi, Available online: 
+[S2] WiringPi, [online] Available: 
 https://github.com/WiringPi/WiringPi
+
+[M1] Sunny. Raspberry Pi Robot Car. [online] Available: https://www.instructables.com/id/Raspberry-Pi-Robot-Car/  
+
+[M2] ELEC Freaks. Ultrasonic Ranging Module HC - SR04. [online] Available: https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf  
+
