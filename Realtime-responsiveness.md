@@ -1,0 +1,7 @@
+L298N chip’s input terminal can be directly connected with the Raspberry PI. Therefore, when L298N drives DC motor, stepper motor can be directly controlled without any latencies, and the function of motor to move forward and backward can be realized. To achieve this function, only the logical level of input can be changed. L298N can accept standard TTL logic supply signal VSS which was connected to the Raspberry Pi’s 5V voltage. L298N has four pins of input which connect to Raspberry PI, receiving the digital signal from it while four output of L298N are connected to motors to control its rotation. 
+
+According to the digital signals sent by Raspberry PI, the rotational direction of the motor can be determined by process of L298N. Using these pins, we actually control the switches of the H-Bridge inside the L298N IC. Then, the outputs of L298N produce logic level to enable the motors.  
+
+The ultrasonic sensor is responsible for sending eight 40kHz and detecting whether there is a pulse signal back. According to high level, time of high output IO duration is the time from sending ultrasonic to returning. The whole calculation is based on the function Test distance = (high level time×velocity of sound (340M/S) / 2.  
+
+Threads was used in the program that the main program used to judge the mop robot whether it should move forward, stop or turn would wait for the thread of ultrasonic part to finish to run. However, it is still a real time process since the time to transfer the result of the ultrasonic part to the main part can be ignored.  
