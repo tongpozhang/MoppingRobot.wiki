@@ -1,1 +1,1 @@
-1
+After the project, each member of the group has a better understanding of the theory and practice of real-time embedded systems firmware and application programming. The project do help each member of the group to be introduced to the techniques and standards pf spftware design, implementation and development for Raspberry PI, Linux system, real-time embedded system and C++ language. 
