@@ -1,1 +1,1 @@
-1
+![componentlist1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/componentlist1.pdf)
