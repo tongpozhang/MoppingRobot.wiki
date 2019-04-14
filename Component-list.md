@@ -1,1 +1,5 @@
-![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/componentlist1.pdf)
+![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/1.png)
+![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/1.png)
+![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/1.png)
+![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/1.png)
+![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/1.png)
