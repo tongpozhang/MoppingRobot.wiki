@@ -40,6 +40,8 @@ Welcome to the MoppingRobot wiki!
 
 ### [4.4 Issues and solution](https://github.com/tongpozhang/MoppingRobot/wiki/Issues-and-solutions)
 
+### [4.5 Realtime responsiveness](https://github.com/tongpozhang/MoppingRobot/wiki/Issues-and-solutions)
+
 ## 5 Conclusion
 
 ### [5.1 Discussion](https://github.com/tongpozhang/MoppingRobot/wiki/Discussion)
