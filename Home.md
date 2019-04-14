@@ -10,7 +10,7 @@ Welcome to the MoppingRobot wiki!
 
 ## 2 Hardware  
 
-### 2.1 Hardware design   
+### [2.1 Hardware design](https://github.com/tongpozhang/MoppingRobot/wiki/Hardware-Design)   
 
 ### 2.2 Prototype board 
  
