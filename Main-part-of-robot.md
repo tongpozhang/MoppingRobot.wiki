@@ -1,1 +1,3 @@
-1
+Assembling the smart car is an interesting process.
+First, connect the wires to the copper rings at the end of the four motors. Next, secure the wheels, velocimetry code wheels, and motor to the chassis using fasteners, screws, and nuts. And connect the motor and motor drive module together. Then connect the motor drive module and the Raspberry Pi according to the Raspberry Pi 40-pin comparison table. In this way, the assembly work of the car is completed [M1].
+Also, we used the HC-SR04 ultrasonic sensor to measure the distance between the mopping robot and the obstacle. Ultrasonic ranging module HC - SR04 provides 2cm-400cm non-contact measurement function, the ranging accuracy can reach to 3mm [M2]. The modules include ultrasonic transmitters, receiver and control circuit.
