@@ -9,3 +9,4 @@
 ![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/9.png)
 ![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/10.png)
 ![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/powerbank.png)
+Power bank：20000mAh
