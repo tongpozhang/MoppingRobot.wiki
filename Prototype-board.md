@@ -6,6 +6,6 @@ The circuit can utilize the Voltage Regulator(78M05) to obtain 5V logic level fr
 
 ![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/15.png)  
 
-Some pictures of the prototype testing with the LED inserted.  
+The picture of the prototype testing with the LED inserted can be seen in the following.  
 
 ![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/hd1.jpg) 
