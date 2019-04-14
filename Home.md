@@ -1,48 +1,47 @@
 Welcome to the MoppingRobot wiki!
 # Content
-## Background  
+## 1 Background  
 
-### [*Abstract](https://github.com/tongpozhang/MoppingRobot/wiki/Abstract)  
+### [1.1 Abstract](https://github.com/tongpozhang/MoppingRobot/wiki/Abstract)  
 
-### [*Function](https://github.com/tongpozhang/MoppingRobot/wiki/Function)  
+### [1.2 Function](https://github.com/tongpozhang/MoppingRobot/wiki/Function)  
 
-### Component  list 
+### 1.3 Component  list 
 
-## Hardware  
+## 2 Hardware  
 
-### *Hardware design   
+### 2.1 Hardware design   
 
-### *Prototype board 
+### 2.2 Prototype board 
  
-### *PCB board  
+### 2.3 PCB board  
 
-### *Main part of robot  
+### 2.4 Main part of robot  
 
-## Software
+## 3 Software
 
-### [*Software Design](https://github.com/tongpozhang/MoppingRobot/wiki/Software-Design)
+### [3.1 Software Design](https://github.com/tongpozhang/MoppingRobot/wiki/Software-Design)
 
+### [3.2 Codes of Interface](https://github.com/tongpozhang/MoppingRobot/tree/master/software/interface)
 
-### [*Codes of Interface](https://github.com/tongpozhang/MoppingRobot/tree/master/software/interface)
+### [3.3 Codes of Automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/automatic)
 
-### [*Codes of Automatic mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/automatic)
+### [3.4 Codes of Manual mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/manual)
 
-### [*Codes of Manual mode](https://github.com/tongpozhang/MoppingRobot/tree/master/software/manual)
+### [3.5 Codes of the QT project](https://github.com/tongpozhang/MoppingRobot/tree/master/Project)
 
-### [*Codes of the QT project](https://github.com/tongpozhang/MoppingRobot/tree/master/Project)
+## 4 Evaluation
 
-## Evaluation
+### 4.1 Revision control
 
-### *Revision control
+### 4.2 Project management
 
-### *Project management
+### 4.3 Testing
 
-### *Testing
+## 5 Conclusion
 
-## Conclusion
+### 5.1 Discussion
 
-### *Discussion
+### [5.2 Reference](https://github.com/tongpozhang/MoppingRobot/wiki/Reference)
 
-### [*Reference](https://github.com/tongpozhang/MoppingRobot/wiki/Reference)
-
-### *Social Media Links
+### 5.3 Social Media Links
