@@ -42,7 +42,7 @@ Welcome to the MoppingRobot wiki!
 
 ## 5 Conclusion
 
-### 5.1 Discussion
+### [5.1 Discussion](https://github.com/tongpozhang/MoppingRobot/wiki/Discussion)
 
 ### [5.2 Reference](https://github.com/tongpozhang/MoppingRobot/wiki/Reference)
 
