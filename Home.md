@@ -6,7 +6,7 @@ Welcome to the MoppingRobot wiki!
 
 ### [1.2 Function](https://github.com/tongpozhang/MoppingRobot/wiki/Function)  
 
-### 1.3 Component  list 
+### [1.3 Component list](https://github.com/tongpozhang/MoppingRobot/wiki/Component-list) 
 
 ## 2 Hardware  
 
