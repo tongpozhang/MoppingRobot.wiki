@@ -38,7 +38,7 @@ Welcome to the MoppingRobot wiki!
 
 ### [4.3 Testing](https://github.com/tongpozhang/MoppingRobot/wiki/Testing)
 
-### 4.4 Group meeting
+### [4.4 Group meeting](https://github.com/tongpozhang/MoppingRobot/wiki/Group-meeting)
 
 ## 5 Conclusion
 
