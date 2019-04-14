@@ -3,4 +3,4 @@ The concept was raised by the group. There is no need to know the details of the
 ![aimage3](https://github.com/tongpozhang/MoppingRobot/blob/master/image/hui3.jpg)
 
 While cleaning the desk it directly runs a path in spiral shape which can be seen in the figure below.
-![aimage3](https://github.com/tongpozhang/MoppingRobot/blob/master/image/hui1.jpg)
+![aimage3](https://github.com/tongpozhang/MoppingRobot/blob/master/image/desk.jpg)
