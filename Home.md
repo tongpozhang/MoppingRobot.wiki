@@ -32,7 +32,7 @@ Welcome to the MoppingRobot wiki!
 
 ## 4 Evaluation
 
-### 4.1 Revision control
+### [4.1 Revision control](https://github.com/tongpozhang/MoppingRobot/wiki/Revision-Control)
 
 ### [4.2 Project management](https://github.com/tongpozhang/MoppingRobot/wiki/Project-mangament)
 
