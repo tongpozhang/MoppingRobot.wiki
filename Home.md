@@ -34,7 +34,7 @@ Welcome to the MoppingRobot wiki!
 
 ### 4.1 Revision control
 
-### 4.2 Project management
+### [4.2 Project management](https://github.com/tongpozhang/MoppingRobot/wiki/Project-mangament)
 
 ### 4.3 Testing
 
