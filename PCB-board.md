@@ -8,3 +8,5 @@ Connection of PCB terminals are made on the bottom, which makes it easier to acc
 
 ## Finished PCB
 Figures showing the finished PCB board.
+![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/hd2.jpg) 
+![image1](https://github.com/tongpozhang/MoppingRobot/blob/master/image/hd3.jpg) 
