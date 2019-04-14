@@ -36,7 +36,7 @@ Welcome to the MoppingRobot wiki!
 
 ### [4.2 Project management](https://github.com/tongpozhang/MoppingRobot/wiki/Project-mangament)
 
-### 4.3 Testing
+### [4.3 Testing](https://github.com/tongpozhang/MoppingRobot/wiki/Testing)
 
 ### 4.4 Group meeting
 
