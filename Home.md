@@ -16,7 +16,7 @@ Welcome to the MoppingRobot wiki!
  
 ### [2.3 PCB board](https://github.com/tongpozhang/MoppingRobot/wiki/PCB-board)  
 
-### 2.4 Main part of robot  
+### [2.4 Main part of robot](https://github.com/tongpozhang/MoppingRobot/wiki/Main-part-of-robot)  
 
 ## 3 Software
 
