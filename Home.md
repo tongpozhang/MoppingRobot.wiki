@@ -44,6 +44,6 @@ Welcome to the MoppingRobot wiki!
 
 ### [5.1 Discussion](https://github.com/tongpozhang/MoppingRobot/wiki/Discussion)
 
-### [5.2 Reference](https://github.com/tongpozhang/MoppingRobot/wiki/Reference)
+### [5.2 References](https://github.com/tongpozhang/MoppingRobot/wiki/Reference)
 
 ### [5.3 Social Media Links](https://github.com/tongpozhang/MoppingRobot/wiki/Social-Media-Links)
